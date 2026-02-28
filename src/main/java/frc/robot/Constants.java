@@ -21,5 +21,8 @@ public final class Constants {
     public static final double DEADBAND = 0.05;
 }
   public static final double maxSpeed = Units.feetToMeters(4.5);
+  public static final double IntakeSpeed = 0.5;
   public static final double ArmSpeed = 0.2;
+  public static final double ShooterSpeed = 0.6;
+  public static final double ShooterBallInSpeed = 0.3;
 }

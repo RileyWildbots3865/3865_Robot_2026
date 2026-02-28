@@ -20,8 +20,8 @@ public class RobotArmSubsystem extends SubsystemBase {
             private final RelativeEncoder encoder;
             
             // Configuración
-            private final double TARGET_ANGLE = 165; // Grados a mover
-            private boolean isExtended = false; // Estado actual (false = en 0, true = en 90)
+            private final double TARGET_ANGLE = 138; // Grados a mover
+            public boolean isExtended = false;// Estado actual (false = en 0, true = en 90)
         
             public RobotArmSubsystem() {
                 // ID of the motor (cámbialo por el tuyo)
@@ -69,6 +69,11 @@ public class RobotArmSubsystem extends SubsystemBase {
         
             public void intakeMotorRun(double speed) {
                 motor2.set(speed);
-
-    }
+            }
+            // public void ArmOut(double speed){
+            //     motor1.set(speed);
+            // }
+            // public void ArmIn(double speed){
+            //     motor1.set(-speed);
+            // }
 }
